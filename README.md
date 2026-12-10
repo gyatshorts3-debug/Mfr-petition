@@ -24,6 +24,7 @@ Licky T (Licky_T) is a Twitch streamer known for being greedy, switching up on h
 | Site | What it is |
 | --- | --- |
 | [Licky T Wiki](https://gyatshorts3-debug.github.io/licky-t/) | The full encyclopedia page |
+| [LickyT Fandom Wiki](https://lickyt.fandom.com/wiki/LickyT_Wiki) | The community wiki on Fandom |
 | [Make Licky_T Play MFR](https://mfr-petition.vercel.app/) | This petition |
 | [Who is Licky T?](https://licky-t-trust.vercel.app/who-is-licky-t) | Bio, lore and FAQ |
 | [Licky_T Trust Meter](https://licky-t-trust.vercel.app/) | Live tracker of how late he is ([repo](https://github.com/gyatshorts3-debug/licky-T-trust)) |
