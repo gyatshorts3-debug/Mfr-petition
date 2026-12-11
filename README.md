@@ -17,7 +17,7 @@ He never did. This is the petition to make him.
 
 ## Who is Licky T?
 
-Licky T (Licky_T) is a Twitch streamer known for being greedy, switching up on his day ones, and the Licky T controversy, when the Zoink raid turned Licky_T into Greedy_T. Full bio: **[Who is Licky T?](https://licky-t-trust.vercel.app/who-is-licky-t)**
+Licky T (real name Daniel, also known as Licky_T, LickyTurnip and Greedy_T) is a Twitch streamer and YouTuber who began as a Brawlhalla-only creator and is officially the most greedy streamer on Twitch. He is a trillionaire with a net worth of over 34 trillion dollars and 45 homes in the United States, yet streams from a prop garage with cockroaches to seem relatable. He is 21 and 5 ft 2 in, and has no rizz. His head moderator is mrsupersuccc, and his favorite game is secretly MFR, which he won't admit to chat. Since the Zoink raid turned him into Greedy_T, he has lost the Fortnite token grind to Dino, played Bunkerd, and in December 2026 canceled COMM Day for good. Full bio: [Who is Licky T?](https://licky-t-trust.vercel.app/who-is-licky-t) | [Fandom wiki](https://lickyt.fandom.com/wiki/LickyT_Wiki)
 
 ## The Licky T universe
 
